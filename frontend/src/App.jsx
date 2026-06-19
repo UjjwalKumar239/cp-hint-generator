@@ -18,7 +18,7 @@ export default function App() {
     setHint("");
 
     try {
-      const res = await fetch("http://localhost:5000/api/hint", {
+      const res = await fetch("https://cp-hint-generator.onrender.com/api/hint", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ problem, difficulty, attempts }),
